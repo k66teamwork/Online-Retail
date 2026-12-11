@@ -6,7 +6,7 @@ from zipfile import ZipFile
 from hashlib import sha256
 
 url = "https://archive.ics.uci.edu/static/public/502/online+retail+ii.zip"
-target = Path(__file__).resolve().parent / "data"
+target = Path(__file__).resolve().parent / "raw"
 target.mkdir(exist_ok=True)
 expected = (Path(__file__).with_name("sha256.txt")).read_text().split()[0]
 with TemporaryDirectory(dir=target) as temp:

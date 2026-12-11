@@ -1,7 +1,31 @@
-# Online-Retail
-Phân khúc khách hàng bán lẻ trực tuyến và kiểm chứng giá trị của phân khúc
+# Online-Retail · ML04
+
+Phân khúc khách hàng bán lẻ trực tuyến và kiểm chứng giá trị của phân khúc.
+
+## Cài đặt và tải dữ liệu
+
+Dùng Python 3.11 trở lên. Từ thư mục gốc của kho, chạy:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python data/tai_du_lieu.py
+```
+
+Trên Windows PowerShell, dùng `.venv\Scripts\Activate.ps1` để kích hoạt môi trường. Nếu chỉ cần tải dữ liệu, chạy trực tiếp script bằng Python. [Nguồn, từ điển và mẫu dữ liệu](data/README.md)
+
+## Cấu trúc kho
+
+| Thư mục | Nội dung |
+|---|---|
+| [data/](data/) | Script tải, mã băm, từ điển và mẫu |
+| [notebooks/](notebooks/) | Khung EDA, đặc trưng, mô hình và phân tích lỗi |
+| [src/](src/) | Tiền xử lý, đặc trưng, huấn luyện và đánh giá |
+| [models/](models/) | Mô hình đã huấn luyện hoặc liên kết tải |
+| [app/](app/) | Ứng dụng demo |
+| [reports/](reports/) | Báo cáo, slide và hình ảnh |
 
 ## Mốc 1
-Đọc [đề xuất dự án](moc-1/ML04-Moc-1.pdf), [từ điển 8 cột](moc-1/tu_dien.csv) và [20 dòng mẫu](moc-1/mau_giao_dich.csv). Từ thư mục gốc của kho, chạy `python3 moc-1/tai_du_lieu.py` bằng Python 3. Script tải từ UCI, kiểm tra SHA-256 và lưu workbook tại `moc-1/data/online_retail_II.xlsx`.
 
-Nguồn dữ liệu và mẫu trích: Daqing Chen, Online Retail II, [UCI](https://doi.org/10.24432/C5CG6D), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Mẫu gồm 10 dòng đầu của mỗi sheet, chuyển sang CSV.
+[Đề xuất dự án ML04 (PDF)](reports/ML04-Moc-1.pdf)
