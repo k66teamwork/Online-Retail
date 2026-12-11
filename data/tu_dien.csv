@@ -1,0 +1,9 @@
+﻿Cột gốc,Kiểu phân tích,Ý nghĩa và quy tắc
+Invoice,Mã,Mã hóa đơn. Tiền tố C đánh dấu hóa đơn hủy.
+StockCode,Mã,Mã mặt hàng. Kiểm tra mã phí như POST trước khi đếm sản phẩm.
+Description,Văn bản,Tên hoặc mô tả mặt hàng. Có thể thiếu.
+Quantity,Số nguyên,Số đơn vị trên dòng hóa đơn. Đối chiếu số âm với giao dịch hủy.
+InvoiceDate,Ngày giờ,Thời điểm ghi hóa đơn. Dùng để chia kỳ và tính lần mua gần nhất.
+Price,Số thực,Đơn giá tính bằng bảng Anh (GBP). Rà soát giá bằng 0 hoặc âm.
+Customer ID,Mã,Mã khách. Dòng thiếu mã cần thống kê riêng khi lập hồ sơ khách.
+Country,Danh mục,Quốc gia cư trú của khách. Dùng để phân tích và lọc trên dashboard.
