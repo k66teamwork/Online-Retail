@@ -29,3 +29,7 @@ Trên Windows PowerShell, dùng `.venv\Scripts\Activate.ps1` để kích hoạt 
 ## Mốc 1
 
 [Đề xuất dự án ML04 (PDF)](reports/ML04-Moc-1.pdf)
+
+## Thành viên 2
+
+[Cách chạy thực nghiệm, dashboard và danh sách file/cột cần bàn giao](src/README.md)
