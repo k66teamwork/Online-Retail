@@ -33,3 +33,7 @@ Trên Windows PowerShell, dùng `.venv\Scripts\Activate.ps1` để kích hoạt 
 ## Thành viên 2
 
 [Cách chạy thực nghiệm, dashboard và danh sách file/cột cần bàn giao](src/README.md)
+
+## Demo Cloudflare
+
+[Đóng gói và triển khai bản Streamlit dùng dữ liệu giả lập](deploy/README.md).

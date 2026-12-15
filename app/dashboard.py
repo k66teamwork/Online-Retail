@@ -15,12 +15,15 @@ from src.validation import read_snapshot
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--run", required=True, type=Path, help="Thư mục kết quả lệnh train")
+    parser.add_argument("--synthetic", action="store_true", help="Hiện thông báo dữ liệu giả lập")
     parser.add_argument("--customers", type=Path, help="Bảng customers.csv dùng để hiển thị")
     parser.add_argument("--profiles", type=Path, help="CSV chứa cluster_id, name, action")
     parser.add_argument("--invoice-adapter", help="Mô-đun Python tin cậy cung cấp build_snapshot")
     args = parser.parse_args()
     st.set_page_config(page_title="Phân khúc khách hàng ML04", layout="wide")
     st.title("Phân khúc khách hàng")
+    if args.synthetic:
+        st.warning("Dữ liệu giả lập (synthetic). Mô hình và số liệu chỉ dùng để minh họa chức năng dashboard.")
     bundle = joblib.load(args.run / "segmentation.joblib")
     customers = pd.read_csv(args.customers or args.run / "customers.csv", dtype={"customer_id": "string"})
     if args.profiles:

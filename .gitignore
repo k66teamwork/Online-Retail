@@ -225,3 +225,9 @@ __marimo__/
 # Dữ liệu tải từ UCI
 /data/raw/
 /moc-1/data/
+
+# Cloudflare demo build
+node_modules/
+/dist/
+/.wrangler/
+/.cloudflare/
