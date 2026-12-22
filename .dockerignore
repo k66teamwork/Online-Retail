@@ -1,0 +1,6 @@
+**
+!requirements.txt
+!src/
+!src/*.py
+!app/
+!app/dashboard.py
