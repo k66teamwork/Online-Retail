@@ -231,3 +231,10 @@ node_modules/
 /dist/
 /.wrangler/
 /.cloudflare/
+
+# Dữ liệu và mô hình cục bộ
+*.xlsx
+*.parquet
+*.joblib
+*.onnx
+*.pt
